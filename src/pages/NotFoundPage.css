@@ -1,0 +1,8 @@
+.not-found-message {
+	margin-top: 150px;
+	text-align: center;
+	font-size: 48px;
+	font-weight: bold;
+	color: rgb(180, 180, 180);
+	margin-top: calc(50vh - 60px);
+}
